@@ -1,0 +1,928 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b18">
+<meta name="description" content="BB Software Corporation - Creating software, games and digital experiences.">
+<title>BB Software Corporation | Official Website</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #080b18;
+  --panel: #11182a;
+  --blue: #6485ff;
+  --purple: #9b75ff;
+  --text: #f5f6ff;
+  --muted: #a2abc2;
+  --border: rgba(255,255,255,.09);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: min(1180px, 90%);
+  margin: auto;
+}
+
+/* Navigation */
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(8,11,24,.82);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+  height: 76px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -.5px;
+}
+
+.logo-icon {
+  width: 39px;
+  height: 39px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg,var(--blue),var(--purple));
+  color: white;
+  font-size: 17px;
+  box-shadow: 0 5px 25px #6485ff55;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: var(--muted);
+  font-size: 13px;
+  transition: .25s;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.nav-button {
+  padding: 11px 19px;
+  border-radius: 9px;
+  background: linear-gradient(120deg,var(--blue),var(--purple));
+  color: white !important;
+  font-weight: 700;
+}
+
+/* Hero */
+
+.hero {
+  min-height: 760px;
+  padding-top: 180px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 650px;
+  height: 650px;
+  right: -150px;
+  top: 80px;
+  background: radial-gradient(circle,#526eff30,transparent 68%);
+  filter: blur(20px);
+  pointer-events: none;
+}
+
+.hero-content {
+  max-width: 780px;
+  position: relative;
+  z-index: 1;
+  padding-bottom: 110px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 15px;
+  border: 1px solid #6485ff55;
+  border-radius: 30px;
+  background: #6485ff12;
+  color: #a9bbff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  background: #68e7bb;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #68e7bb;
+}
+
+.hero h1 {
+  font-size: clamp(48px,7vw,86px);
+  line-height: 1.08;
+  letter-spacing: -5px;
+  margin: 32px 0 24px;
+  font-weight: 900;
+}
+
+.gradient {
+  background: linear-gradient(100deg,#8ba6ff,#b18aff,#71e4d0);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.9;
+  max-width: 580px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 38px;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 750;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+}
+
+.btn-primary {
+  background: linear-gradient(120deg,#6485ff,#9677ff);
+  color: white;
+  box-shadow: 0 10px 35px #6485ff35;
+}
+
+.btn-secondary {
+  border: 1px solid var(--border);
+  background: #ffffff08;
+  color: white;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 45px;
+  margin-top: 65px;
+}
+
+.stat strong {
+  display: block;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.stat span {
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Common sections */
+
+section {
+  scroll-margin-top: 95px;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-heading .small {
+  color: #8ca4ff;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  font-size: clamp(30px,4vw,45px);
+  letter-spacing: -2px;
+  margin: 15px 0;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Projects */
+
+.projects {
+  background: linear-gradient(180deg,#0b1020,#0d1325);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+  background: #121a30;
+  transition: .35s;
+}
+
+.project-card:hover {
+  border-color: #6485ff88;
+  transform: translateY(-5px);
+}
+
+.project-art {
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 50%,#627cff55,transparent 45%),
+    linear-gradient(135deg,#18254b,#17152f);
+}
+
+.project-art::before,
+.project-art::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border: 1px solid #ffffff17;
+  border-radius: 50%;
+}
+
+.project-art::after {
+  width: 320px;
+  height: 320px;
+}
+
+.art-logo {
+  position: relative;
+  z-index: 1;
+  font-size: 100px;
+  font-weight: 900;
+  letter-spacing: -10px;
+  background: linear-gradient(135deg,#fff,#8daaff,#a98aff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 10px 50px #6485ff55;
+}
+
+.project-info {
+  padding: 55px 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.badge {
+  width: fit-content;
+  padding: 6px 12px;
+  border-radius: 30px;
+  background: #68e7bb14;
+  color: #68e7bb;
+  border: 1px solid #68e7bb35;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.project-info h3 {
+  font-size: 38px;
+  margin: 20px 0 12px;
+  letter-spacing: -2px;
+}
+
+.project-info p {
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.version {
+  margin: 24px 0;
+  color: #b1c1ff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.project-info .btn {
+  width: fit-content;
+}
+
+/* Features */
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.feature {
+  padding: 30px;
+  background: linear-gradient(145deg,#141d34,#0f1628);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  transition: .3s;
+}
+
+.feature:hover {
+  transform: translateY(-7px);
+  border-color: #6485ff77;
+}
+
+.feature-icon {
+  width: 47px;
+  height: 47px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #6485ff20;
+  font-size: 21px;
+  margin-bottom: 22px;
+}
+
+.feature h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.feature p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* Download */
+
+.download-section {
+  padding: 90px 0;
+  background:
+    radial-gradient(ellipse at center,#526eff25,transparent 65%),
+    #0b1020;
+}
+
+.download-box {
+  text-align: center;
+  padding: 65px 25px;
+  border: 1px solid #6485ff45;
+  border-radius: 22px;
+  background: linear-gradient(135deg,#172448aa,#18152eaa);
+}
+
+.download-box h2 {
+  font-size: clamp(30px,4vw,45px);
+  letter-spacing: -2px;
+  margin-bottom: 15px;
+}
+
+.download-box p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.download-box .btn {
+  margin: 5px;
+}
+
+.download-note {
+  display: block;
+  color: #7f8ca8;
+  font-size: 11px;
+  margin-top: 22px;
+}
+
+/* About */
+
+.about-content {
+  max-width: 760px;
+  text-align: center;
+  margin: auto;
+}
+
+.about-content p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 2;
+}
+
+/* Footer */
+
+footer {
+  border-top: 1px solid var(--border);
+  background: #070a14;
+  padding: 55px 0 25px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding-bottom: 40px;
+}
+
+.footer-description {
+  color: var(--muted);
+  font-size: 12px;
+  max-width: 300px;
+  margin-top: 15px;
+  line-height: 1.8;
+}
+
+.footer-links {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: #65718b;
+  font-size: 11px;
+}
+
+/* Animation */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive */
+
+@media(max-width:800px) {
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+  }
+
+  .project-card {
+    grid-template-columns: 1fr;
+  }
+
+  .project-art {
+    min-height: 240px;
+  }
+
+  .project-info {
+    padding: 35px 28px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width:550px) {
+  .navbar {
+    height: auto;
+    min-height: 72px;
+    flex-wrap: wrap;
+    padding: 13px 0;
+    gap: 12px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .nav-links a {
+    font-size: 10px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 190px;
+  }
+
+  .hero-content {
+    padding-bottom: 80px;
+  }
+
+  .hero h1 {
+    letter-spacing: -2.5px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .hero-stats {
+    gap: 22px;
+  }
+
+  .stat strong {
+    font-size: 18px;
+  }
+
+  .section {
+    padding: 75px 0;
+  }
+
+  .footer-top {
+    flex-direction: column;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <a href="#" class="logo">
+      <span class="logo-icon">BB</span>
+      <span>BB Software Corporation</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#features">Services</a>
+      <a href="#about">About</a>
+      <a href="#downloads" class="nav-button">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero container" id="home">
+  <div class="hero-content reveal">
+
+    <div class="eyebrow">
+      <span class="dot"></span>
+      Independent Software Studio
+    </div>
+
+    <h1>
+      Creating Beyond<br>
+      <span class="gradient">Imagination.</span>
+    </h1>
+
+    <p>
+      Welcome to BB Software Corporation.
+      We create software, develop games, and explore
+      new possibilities through technology and creativity.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#projects" class="btn btn-primary">
+        Explore Our Projects →
+      </a>
+
+      <a href="https://github.com/BB-Software-Corporation"
+         target="_blank" rel="noopener noreferrer"
+         class="btn btn-secondary">
+        Visit GitHub ↗
+      </a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <strong>BB</strong>
+        <span>Our Identity</span>
+      </div>
+
+      <div class="stat">
+        <strong>MRH</strong>
+        <span>Featured Project</span>
+      </div>
+
+      <div class="stat">
+        <strong>∞</strong>
+        <span>Possibilities</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section class="section projects" id="projects">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div class="small">Our Projects</div>
+      <h2>Discover What We Create</h2>
+      <p>Explore our software and development projects.</p>
+    </div>
+
+    <div class="project-card reveal">
+
+      <div class="project-art">
+        <div class="art-logo">MRH</div>
+      </div>
+
+      <div class="project-info">
+
+        <span class="badge">FEATURED PROJECT</span>
+
+        <h3>MRH</h3>
+
+        <p>
+          Discover MRH, a featured project developed
+          by BB Software Corporation.
+          Get the latest available version and
+          explore the project on GitHub.
+        </p>
+
+        <div class="version">
+          LATEST RELEASE · v1.3.7.0
+        </div>
+
+        <a href="https://github.com/BB-Software-Corporation/MRH/releases/download/MRH-v1.3.7.0/MRH-v1.3.7.0.zip"
+           class="btn btn-primary">
+          Download MRH →
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURES -->
+
+<section class="section" id="features">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div class="small">What We Do</div>
+      <h2>Driven by Creativity</h2>
+      <p>Our approach to software and digital experiences.</p>
+    </div>
+
+    <div class="features-grid">
+
+      <div class="feature reveal">
+        <div class="feature-icon">💻</div>
+        <h3>Software Development</h3>
+        <p>
+          Developing software solutions and exploring
+          new possibilities through technology.
+        </p>
+      </div>
+
+      <div class="feature reveal">
+        <div class="feature-icon">🎮</div>
+        <h3>Game Development</h3>
+        <p>
+          Creating interactive projects and
+          bringing digital experiences to life.
+        </p>
+      </div>
+
+      <div class="feature reveal">
+        <div class="feature-icon">🚀</div>
+        <h3>Innovation</h3>
+        <p>
+          Continuously exploring ideas,
+          improving projects, and building for the future.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+
+<section class="download-section" id="downloads">
+  <div class="container">
+
+    <div class="download-box reveal">
+
+      <div class="eyebrow">
+        <span class="dot"></span>
+        Available Now
+      </div>
+
+      <h2>Get <span class="gradient">MRH</span></h2>
+
+      <p>
+        Download the latest available release of MRH.
+        Start exploring today.
+      </p>
+
+      <a href="https://github.com/BB-Software-Corporation/MRH/releases/download/MRH-v1.3.7.0/MRH-v1.3.7.0.zip"
+         class="btn btn-primary">
+        ↓ Download MRH v1.3.7.0
+      </a>
+
+      <a href="https://github.com/BB-Software-Corporation/MRH/releases"
+         target="_blank" rel="noopener noreferrer"
+         class="btn btn-secondary">
+        All Releases ↗
+      </a>
+
+      <span class="download-note">
+        Download package: ZIP · Hosted on GitHub
+      </span>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div class="small">About Us</div>
+      <h2>BB Software Corporation</h2>
+    </div>
+
+    <div class="about-content reveal">
+      <p>
+        BB Software Corporation is a software development
+        organization focused on creating software and
+        digital projects.
+        <br><br>
+        We believe in creativity, technology, and the
+        possibilities of building something new.
+        Our projects represent our passion for development
+        and our commitment to continuous improvement.
+        <br><br>
+        Thank you for visiting our official website.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-top">
+
+      <div>
+        <a href="#" class="logo">
+          <span class="logo-icon">BB</span>
+          <span>BB Software Corporation</span>
+        </a>
+
+        <p class="footer-description">
+          Creating software, developing experiences,
+          and exploring the possibilities of technology.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#about">About</a>
+
+        <a href="https://github.com/BB-Software-Corporation"
+           target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>
+        © <span id="year"></span>
+        BB Software Corporation. All Rights Reserved.
+      </span>
+
+      <span>Built with passion.</span>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+// Scroll reveal animation
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+</script>
+
+</body>
+</html>
