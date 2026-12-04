@@ -66,6 +66,55 @@
             background: #001a3f;
             padding: 2.5px 0 3px 0;
         }
+
+        descriptText
+        {
+            display: block;
+            text-align: left;
+            font-size: 18px;
+            font-weight: normal;
+            max-width: 900px;
+            margin: 20px auto;
+            line-height: 1.6;
+            text-wrap: wrap;
+        }
+
+        buyButton
+        {
+            display: block;
+            width: fit-content;
+            padding: 20px;
+            margin: 20px auto;
+            background-color: #703c00;
+            color: rgb(202, 223, 255);
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 16px;
+            text-align: center;
+            padding: 22px 320px;
+        }
+
+        gameTitle
+        {
+            text-align: center;
+            font-size: 32px;
+            font-weight: bold;
+            display: block;
+            text-align: center;
+            max-width: 900px;
+            margin: 60px auto auto auto;
+            line-height: 1.6;
+        }
+
+        video
+        {
+            display: block;
+            margin: 20px auto;
+            max-width: 100%;
+            height: auto;
+        }
     </style>
 </head>
 
@@ -76,6 +125,44 @@
         <menuButton onclick="window.location.href='softwares.html'">Explore Softwares</menuButton>
         <menuButton onclick="window.location.href='downloads.html'">Downloads</menuButton>
     </menu>
-    <h1>Explorering The Games</h1>
+    <h1>BB Corporation 2026 New Games</h1>
+    <gameTitle style="color: rgb(209, 136, 0);">MRH v1.3.7.0</gameTitle>
+    <img src="../assets/MRH Game.bmp" alt="MRH Game" style="display: block; margin: 0 auto; max-width: 100%; height: auto;"/>
+    
+    <descriptText>
+        BB Corporation Recommended Game for 2026<br>
+        MRH is a 2D platformer game with difficult levels.<br>
+
+        <buyButton onclick="window.location.href='https://github.com/BB-Software-Corporation/MRH/releases/download/MRH-v1.3.7.0/MRH-v1.3.7.0.zip'">Buy MRH Now</buyButton>
+
+        <video src="../assets/MRH Game.mp4" autoplay loop></video>
+
+        <h2>
+            Game requirements:
+        </h2>
+        <ul>
+            <li>NVIDIA Quadro K620 or better</li>
+            <li>Windows 10 / Windows 11</li>
+        </ul>
+        <h2>
+            Attention
+        </h2>
+        <ul>
+            <li>The game not supports Linux or MacOS</li>
+            <li>Game only supports Windows platform</li>
+        </ul>
+
+        <h2>Latest Version</h2>
+        <ul>
+            <li><h4>MRH-v1.3.7.2</h4></li>
+        </ul>
+
+        <h2>Pricing</h2>
+        <ul>
+            <li><h4 style="color: red;">Original: $20.00</h4></li>
+            <li><h4 style="color: lightgreen;">Discount: $16.98</h4></li>
+        </ul>
+    </descriptText>
+    <buyButton onclick="window.location.href='https://github.com/BB-Software-Corporation/MRH/releases/download/MRH-v1.3.7.0/MRH-v1.3.7.0.zip'" style="color: rgb(203, 221, 255);">Pay Now</buyButton>
 </body>
 </html>
