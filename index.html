@@ -88,10 +88,19 @@
             cursor: pointer;
             text-decoration: none;
             font-size: 16px;
+            transition: 0.16s ease;
         }
 
         .menuButton:hover {
             background-color: #0056ac;
+            transform: translate(0, 1.8px);
+            transition: ease 0.16s;
+        }
+
+        .menuButton:active {
+            background-color: #0069a7;
+            transform: translate(0, 0px);
+            transition: ease 0.16s;
         }
 
         .highLightMenuButton {
@@ -150,14 +159,18 @@
             border-radius: 4px;
             text-decoration: none;
             font-size: 18px;
+            transition: 0.16s ease;
         }
 
         .bButton:hover {
-            background-color: #0069d9;
+            background-color: #007bff;
+            transform: scale(1.05);
+            transition:ease 0.16s;
         }
 
         .bButton:active {
             background-color: #003366;
+            transform: scale(0.95);
         }
 
         /* Mobile Layout */

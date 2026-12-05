@@ -30,19 +30,29 @@
             line-height: 1.6;
         }
         
-        menuButton
-        {
+        .menuButton {
             display: inline-block;
-            padding: 10px 20px;
+            padding: 20px;
             margin: 5px;
             background-color: #005586;
             color: white;
-            border: none;
             border-radius: 4px;
             cursor: pointer;
             text-decoration: none;
             font-size: 16px;
-            padding: 20px;
+            transition: 0.16s ease;
+        }
+
+        .menuButton:hover {
+            background-color: #0056ac;
+            transform: translate(0, 1.8px);
+            transition: ease 0.16s;
+        }
+
+        .menuButton:active {
+            background-color: #0069a7;
+            transform: translate(0, 0px);
+            transition: ease 0.16s;
         }
 
         highLightMenuButton
@@ -79,23 +89,6 @@
             text-wrap: wrap;
         }
 
-        buyButton
-        {
-            display: block;
-            width: fit-content;
-            padding: 20px;
-            margin: 20px auto;
-            background-color: #703c00;
-            color: rgb(202, 223, 255);
-            border: none;
-            border-radius: 4px;
-            cursor: pointer;
-            text-decoration: none;
-            font-size: 16px;
-            text-align: center;
-            padding: 22px 320px;
-        }
-
         gameTitle
         {
             text-align: center;
@@ -115,19 +108,40 @@
             max-width: 100%;
             height: auto;
         }
+
+        .gamshowImg
+        {
+            display: block;
+            margin: 20px auto;
+            max-width: 100%;
+            height: auto;
+            transition: 0.16s ease;
+        }
+        .gamshowImg:hover
+        {
+            cursor: pointer;
+            transform: scale(1.02);
+            transition: transform 0.3s ease;
+        }
+        .gamshowImg:active
+        {
+            transform: scale(0.98);
+            transition: transform 0.1s ease;
+        }
+
     </style>
 </head>
 
 <body>
     <menu>
-        <menuButton onclick="window.location.href='../index.html'">Home</menuButton>
-        <highLightMenuButton onclick="window.location.href='games.html'">Explore Games</highLightMenuButton>
-        <menuButton onclick="window.location.href='softwares.html'">Explore Softwares</menuButton>
-        <menuButton onclick="window.location.href='downloads.html'">Downloads</menuButton>
+        <menuButton class="menuButton" onclick="window.location.href='../index.html'">Home</menuButton>
+        <highLightMenuButton class="highLightMenuButton" onclick="window.location.href='games.html'">Explore Games</highLightMenuButton>
+        <menuButton class="menuButton" onclick="window.location.href='softwares.html'">Explore Softwares</menuButton>
+        <menuButton class="menuButton" onclick="window.location.href='downloads.html'">Downloads</menuButton>
     </menu>
     <h1>BB Corporation 2026 New Games</h1>
     <gameTitle style="color: rgb(209, 136, 0);">MRH v1.3.7.0 (COMMING SOON IN 2027 / 9 / 23)</gameTitle>
-    <img src="../assets/MRH Game.bmp" alt="MRH Game" style="display: block; cursor: pointer; margin: 0 auto; max-width: 100%; height: auto;" onclick="window.location.href='games/mrh/index.html'"/>
+    <img src="../assets/MRH Game.bmp" alt="MRH Game" class="gamshowImg" onclick="window.location.href='games/mrh/index.html'"/>
     
     <descriptText>
         BB Corporation Recommended Game for 2026<br>

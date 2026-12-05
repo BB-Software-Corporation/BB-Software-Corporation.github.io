@@ -30,7 +30,7 @@
             line-height: 1.6;
         }
         
-        menuButton
+        .menuButton
         {
             display: inline-block;
             padding: 10px 20px;
@@ -43,26 +43,26 @@
             text-decoration: none;
             font-size: 16px;
             padding: 20px;
+            margin-left: 50px
         }
 
-        highLightMenuButton
+        .menuButton:hover
         {
-            display: inline-block;
-            padding: 10px 20px;
-            margin: 5px;
+            background-color: #0056ac;
+            transform: translate(0, 1.8px);
+            transition: ease 0.16s;
+        }
+
+        .menuButton:active
+        {
             background-color: #0069a7;
-            color: white;
-            border: none;
-            border-radius: 4px;
-            cursor: pointer;
-            text-decoration: none;
-            font-size: 16px;
-            padding: 20px;
+            transform: translate(0, 0px);
+            transition: ease 0.16s;
         }
 
         menu
         {
-            text-align: right;
+            text-align: left;
             background: #001a3f;
             padding: 2.5px 0 3px 0;
         }
@@ -79,7 +79,7 @@
             text-wrap: wrap;
         }
 
-        buyButton
+        .buyButton
         {
             display: block;
             width: fit-content;
@@ -94,6 +94,22 @@
             font-size: 16px;
             text-align: center;
             padding: 22px 320px;
+            transition: 0.16s ease;
+        }
+
+        .buyButton:hover
+        {
+            background-color: #924e00;
+            color: black;
+            transition: ease-in 0.16s;
+        }
+
+        .buyButton:active
+        {
+            background-color: #4e2a00;
+            color: black;
+            transform: translate(0, 2.6px);
+            transition: ease 0.16s;
         }
 
         gameTitle
@@ -114,16 +130,15 @@
             margin: 20px auto;
             max-width: 100%;
             height: auto;
+            transform: scale(1px, 1px);
+            transition: 0.16s ease;
         }
     </style>
 </head>
 
 <body>
     <menu>
-        <menuButton onclick="window.location.href='../../../index.html'">Home</menuButton>
-        <highLightMenuButton onclick="window.location.href='../../games.html'">Explore Games</highLightMenuButton>
-        <menuButton onclick="window.location.href='../../softwares.html'">Explore Softwares</menuButton>
-        <menuButton onclick="window.location.href='../../downloads.html'">Downloads</menuButton>
+        <menuButton class="menuButton" onclick="window.location.href='../../games.html'">Back</menuButton>
     </menu>
     <h1>BB Corporation 2026 New Games</h1>
     <gameTitle style="color: rgb(209, 136, 0);">MRH v1.3.7.0</gameTitle>
@@ -133,7 +148,7 @@
         BB Corporation Recommended Game for 2026<br>
         MRH is a 2D platformer game with difficult levels.<br>
 
-        <buyButton onclick="window.location.href='https://github.com/BB-Software-Corporation/MRH/releases/download/MRH-v1.3.7.0/MRH-v1.3.7.0.zip'">Buy MRH Now</buyButton>
+        <buyButton class="buyButton" onclick="window.location.href='https://github.com/BB-Software-Corporation/MRH/releases/download/MRH-v1.3.7.0/MRH-v1.3.7.0.zip'">Buy MRH Now</buyButton>
 
         <video src="../../../assets/MRH Game.mp4" autoplay loop></video>
 
@@ -163,6 +178,6 @@
             <li><h4 style="color: lightgreen;">Discount: $16.98</h4></li>
         </ul>
     </descriptText>
-    <buyButton onclick="window.location.href='https://github.com/BB-Software-Corporation/MRH/releases/download/MRH-v1.3.7.0/MRH-v1.3.7.0.zip'" style="color: rgb(203, 221, 255);">Pay Now</buyButton>
+    <buyButton class="buyButton" onclick="window.location.href='https://github.com/BB-Software-Corporation/MRH/releases/download/MRH-v1.3.7.0/MRH-v1.3.7.0.zip'" style="color: rgb(203, 221, 255);">Pay Now</buyButton>
 </body>
 </html>
