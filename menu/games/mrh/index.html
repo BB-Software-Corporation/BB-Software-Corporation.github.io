@@ -67,16 +67,24 @@
             padding: 2.5px 0 3px 0;
         }
 
-        descriptText
+        .descriptText
         {
             display: block;
-            text-align: left;
             font-size: 18px;
             font-weight: normal;
             max-width: 900px;
             margin: 20px auto;
             line-height: 1.6;
             text-wrap: wrap;
+            transform: scale(1, 1);
+            transition: ease-in 0.16s;
+        }
+
+        .descriptText:hover
+        {
+            color: rgb(255, 161, 39);
+            transform: scale(1.03, 1.03);
+            transition: ease 0.16s;
         }
 
         .buyButton
@@ -140,18 +148,18 @@
     <menu>
         <menuButton class="menuButton" onclick="window.location.href='../../games.html'">Back</menuButton>
     </menu>
-    <h1>BB Corporation 2026 New Games</h1>
+    <h1>BB Corporation - MR. Hat (Mister Hat)</h1>
     <gameTitle style="color: rgb(209, 136, 0);">MRH v1.3.7.0</gameTitle>
     <img src="../../../assets/MRH Game.bmp" alt="MRH Game" style="display: block; margin: 0 auto; max-width: 100%; height: auto;"/>
     
-    <descriptText>
-        BB Corporation Recommended Game for 2026<br>
+    <descriptText class="descriptText" class="descriptText" class="descriptText">
+        BB Corporation Recommended Game for 2027<br>
         MRH is a 2D platformer game with difficult levels.<br>
 
         <buyButton class="buyButton" onclick="window.location.href='https://bb-corporation-c-2025-inc.itch.io/mrh'">Buy MRH Now</buyButton>
 
         <video src="../../../assets/MRH Game.mp4" autoplay loop></video>
-        <buyButton class="buyButton" onclick="window.location.href='https://bb-software-corporation.github.io/menu/games/mrh/doc.html'" style="color: rgb(203, 221, 255);">View Play Document</buyButton>
+        <buyButton class="buyButton" onclick="window.location.href='doc.html'" style="color: rgb(203, 221, 255);">View Play Document</buyButton>
 
         <h2>
             Game requirements:

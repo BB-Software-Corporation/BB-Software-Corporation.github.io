@@ -67,16 +67,25 @@
             padding: 2.5px 0 3px 0;
         }
 
-        descriptText
+        .descriptText
         {
             display: block;
-            text-align: left;
+            text-align: center;
             font-size: 18px;
             font-weight: normal;
             max-width: 900px;
             margin: 20px auto;
             line-height: 1.6;
             text-wrap: wrap;
+            transform: scale(1, 1);
+            transition: ease-in 0.16s;
+        }
+
+        .descriptText:hover
+        {
+            color: rgb(255, 161, 39);
+            transform: scale(1.03, 1.03);
+            transition: ease 0.16s;
         }
 
         .buyButton
@@ -122,6 +131,7 @@
             max-width: 900px;
             margin: 60px auto auto auto;
             line-height: 1.6;
+            color: rgb(255, 161, 39);
         }
 
         video
@@ -140,10 +150,19 @@
     <menu>
         <menuButton class="menuButton" onclick="window.location.href='index.html'">Back</menuButton>
     </menu>
+
+    <gameTitle>Multiplayer</gameTitle>
+
+    <descriptText class="descriptText">
+        MRH can be played in two players.<br/>
+        If you want to quit a player, you can press the "Esc" key to destroy player 1<br/>
+        And press numpad 7 to destroy player 2.<br/>
+        <br/>
+    </descriptText>
     
     <gameTitle>Game Controls</gameTitle>
 
-    <descriptText>
+    <descriptText class="descriptText">
         <b>X - Attack:</b> Perform an attack against enemies.
         <br>
         <b>B - Drop Through:</b> Drop down through platforms.
@@ -155,7 +174,7 @@
 
     <gameTitle>Combat System</gameTitle>
 
-    <descriptText>
+    <descriptText class="descriptText">
         The combat system allows you to cancel certain attacks and transitions to create combos.
         <br><br>
         <b>Standing Attack:</b> Can be cancelled by crouching or jumping.
@@ -166,17 +185,23 @@
         <br><br>
         <b>Standing Attack → Crouching Attack → Short Jump → Aerial Attack</b>
         <br><br>
+        <video src="../../../assets/MRH Combo.mp4" autoplay loop></video>
+        <br><br>
         Mastering attack cancellations and combos is essential for effective combat.
     </descriptText>
 
     <gameTitle>Enemy Attacks & Special Mechanics</gameTitle>
 
-    <descriptText>
+    <descriptText class="descriptText">
         <b>Bat Sonic Waves:</b> Sonic waves fired by bats can be deflected by attacking them.
+        <br><br>
+        <video src="../../../assets/MRH Sonic Wave.mp4" autoplay loop></video>
         <br><br>
         <b>Electricity:</b> Electric currents can continuously damage you while you remain in contact with them. Invincibility frames do not protect you from continuous electrical contact.
         <br><br>
         <b>Damage Recovery:</b> When you get hit, you can press Jump to cancel your hit reaction and recover more quickly.
+        <br><br>
+        <video src="../../../assets/MRH Damage Recovery.mp4" autoplay loop></video>
         <br><br>
         <b>Projectile Rules:</b> Except for sonic waves, other enemy projectiles cannot be deflected by attacking them. Avoid or evade them instead.
     </descriptText>
