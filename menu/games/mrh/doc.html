@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BB Corporation Games</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #00265c;
+            color: white;
+        }
+
+        h1
+        {
+            text-align: center;
+            font-size: 42px;
+            font-weight: bold;
+        }
+
+        p
+        {
+            text-align: center;
+            font-size: 18px;
+            font-weight: normal;
+            max-width: 900px;
+            margin: 20px auto;
+            line-height: 1.6;
+        }
+        
+        .menuButton
+        {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 5px;
+            background-color: #005586;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 16px;
+            padding: 20px;
+            margin-left: 50px
+        }
+
+        .menuButton:hover
+        {
+            background-color: #0056ac;
+            transform: translate(0, 1.8px);
+            transition: ease 0.16s;
+        }
+
+        .menuButton:active
+        {
+            background-color: #0069a7;
+            transform: translate(0, 0px);
+            transition: ease 0.16s;
+        }
+
+        menu
+        {
+            text-align: left;
+            background: #001a3f;
+            padding: 2.5px 0 3px 0;
+        }
+
+        descriptText
+        {
+            display: block;
+            text-align: left;
+            font-size: 18px;
+            font-weight: normal;
+            max-width: 900px;
+            margin: 20px auto;
+            line-height: 1.6;
+            text-wrap: wrap;
+        }
+
+        .buyButton
+        {
+            display: block;
+            width: fit-content;
+            padding: 20px;
+            margin: 20px auto;
+            background-color: #703c00;
+            color: rgb(202, 223, 255);
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 16px;
+            text-align: center;
+            padding: 22px 320px;
+            transition: 0.16s ease;
+        }
+
+        .buyButton:hover
+        {
+            background-color: #924e00;
+            color: black;
+            transition: ease-in 0.16s;
+        }
+
+        .buyButton:active
+        {
+            background-color: #4e2a00;
+            color: black;
+            transform: translate(0, 2.6px);
+            transition: ease 0.16s;
+        }
+
+        gameTitle
+        {
+            text-align: center;
+            font-size: 32px;
+            font-weight: bold;
+            display: block;
+            text-align: center;
+            max-width: 900px;
+            margin: 60px auto auto auto;
+            line-height: 1.6;
+        }
+
+        video
+        {
+            display: block;
+            margin: 20px auto;
+            max-width: 100%;
+            height: auto;
+            transform: scale(1px, 1px);
+            transition: 0.16s ease;
+        }
+    </style>
+</head>
+
+<body>
+    <menu>
+        <menuButton class="menuButton" onclick="window.location.href='index.html'">Back</menuButton>
+    </menu>
+    
+    <gameTitle>Game Controls</gameTitle>
+
+    <descriptText>
+        <b>X - Attack:</b> Perform an attack against enemies.
+        <br>
+        <b>B - Drop Through:</b> Drop down through platforms.
+        <br>
+        <b>A - Jump:</b> Jump. You can also perform a short jump by lightly pressing the button.
+        <br>
+        <b>Hold Down - Crouch:</b> Hold the Down key to crouch.
+    </descriptText>
+
+    <gameTitle>Combat System</gameTitle>
+
+    <descriptText>
+        The combat system allows you to cancel certain attacks and transitions to create combos.
+        <br><br>
+        <b>Standing Attack:</b> Can be cancelled by crouching or jumping.
+        <br>
+        <b>Crouching Attack:</b> Can be cancelled by jumping.
+        <br><br>
+        You can combine these moves to perform a combo:
+        <br><br>
+        <b>Standing Attack → Crouching Attack → Short Jump → Aerial Attack</b>
+        <br><br>
+        Mastering attack cancellations and combos is essential for effective combat.
+    </descriptText>
+
+    <gameTitle>Enemy Attacks & Special Mechanics</gameTitle>
+
+    <descriptText>
+        <b>Bat Sonic Waves:</b> Sonic waves fired by bats can be deflected by attacking them.
+        <br><br>
+        <b>Electricity:</b> Electric currents can continuously damage you while you remain in contact with them. Invincibility frames do not protect you from continuous electrical contact.
+        <br><br>
+        <b>Damage Recovery:</b> When you get hit, you can press Jump to cancel your hit reaction and recover more quickly.
+        <br><br>
+        <b>Projectile Rules:</b> Except for sonic waves, other enemy projectiles cannot be deflected by attacking them. Avoid or evade them instead.
+    </descriptText>
+
+    <buyButton class="buyButton" onclick="window.location.href='https://bb-corporation-c-2025-inc.itch.io/mrh'" style="color: rgb(203, 221, 255);">Pay Now</buyButton>
+    <buyButton class="buyButton" onclick="window.location.href='https://github.com/BB-Software-Corporation/MRH/releases/download/MRH-v1.3.7.0/MRH-v1.3.7.0.zip'" style="color: rgb(203, 221, 255);">Get Game As BB Corporation Member</buyButton>
+</body>
+</html>
